@@ -3,7 +3,7 @@
 </p>
 <hr>
 <h1 align="center">Hola!! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, Soy Maria Camila Vargas</h1>
-<h3 align="center">Estudiante de Software | Tecnologa en Gestion Logistca Empresarial </h3>
+<h3 align="center">Estudiante de Software | Tecnologa en Gestion Logistica Empresarial </h3>
 <p align="center">
 <a href="https://www.facebook.com/share/1VPHKwCZMv/?mibextid=wwXIfr" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="akash chowrasia" height="30" width="40" /></a>
  <a href = "mailto: fte4731@gmail.com"><img align="center" src="https://simpleicons.org/icons/gmail.svg" height="30" width="40" /></a>
